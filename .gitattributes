@@ -1,2 +1,26 @@
-# Auto detect text files and perform LF normalization
+# 預設自動處理文字檔換行格式
 * text=auto
+
+# 腳本與設定檔使用 LF
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.ipynb text eol=lf
+
+# 二進位檔案不轉換換行
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.mat binary
+*.zip binary
+*.pt binary
+*.pth binary
+*.mp4 binary
+*.MP4 binary
+*.mov binary
+*.MOV binary
+*.avi binary

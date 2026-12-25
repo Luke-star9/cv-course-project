@@ -1,0 +1,60 @@
+# =====================================================================
+# GitHub 上傳大小保護（GitHub 單檔上限 100 MB、建議倉庫 < 1 GB）
+# 本專案之大型原始影片、模型權重與中繼影像皆保留於本地，不直接提交至 Git。
+# =====================================================================
+
+# --- 模型權重檔 (> 100 MB) ---
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+final-project/ExtractzScript/models/
+final-project/ExtractzScript/report_results/**/weights/
+final-project/RTX5080_results/**/weights/
+
+# --- 原始與 Demo 影片檔 ---
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+*.mkv
+*.MKV
+final-project/dji/
+final-project/ExtractzScript/raw_backup/
+final-project/ExtractzScript/report_results/demo_video/
+final-project/RTX5080_results/demo_video/
+
+# --- 自建資料集原始影像 (約 490 MB；保留 data.yaml 與 YOLO 標註 labels/*.txt) ---
+# 若需一併納入 Git LFS，請改用 Git LFS 追蹤並移除下行註解
+final-project/ExtractzScript/dataset/images/
+*.cache
+
+# --- 精修中繼輸出與大量告警截圖 ---
+# 若想一併上傳告警截圖 (.jpg)，可註解下面兩行（約額外 +85 MB）
+final-project/ExtractzScript/report_results/refined_segment_outputs/
+final-project/ExtractzScript/report_results/xanylabeling_refine_workspace/
+final-project/ExtractzScript/report_results/**/3_alert_snapshots/
+final-project/ExtractzScript/report_results/**/alert_snapshots/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- IDE / OS 暫存檔 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

@@ -1,0 +1,20 @@
+# 影像辨識課程作業與期末專題 Python 相依套件
+# 建議搭配 Python 3.10+ 與 CUDA 版 PyTorch（依顯卡環境自行至 pytorch.org 選擇對應版本）
+
+# 深度學習與物件偵測核心
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.3.0
+
+# 影像處理與數值計算
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# 圖表繪製與設定檔讀取
+matplotlib>=3.7.0
+seaborn>=0.12.0
+PyYAML>=6.0
+
+# 課堂作業指標評估（Fashion-MNIST CNN）
+scikit-learn>=1.3.0
